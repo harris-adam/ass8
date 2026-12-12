@@ -1,4 +1,6 @@
-Name: [Your Name]
+Name: Harris
+
+
 
 1. It depends honestly both searches visit each vertex at most once, so neither is
 always faster. BFS explores level by level, so it is faster when the goal is
@@ -13,5 +15,5 @@ are. A social graph like Facebook has billions of users, but each user is
 friends with only a tiny fraction of them, so almost all of the matrix would
 be empty.
 
-4.a maze  walking down one path as far as you can, and backing up
-to the last junction to try another route when you hit a dead end
+4.like a maze  walking down one path as far as you can, and backing up
+to the last node to try another route when you hit a dead end
