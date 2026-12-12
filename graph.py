@@ -1,9 +1,10 @@
 # graph.py
 # A graph stored using an adjacency list
-# Modified by: Harros
+# Modified by: Harris
 # Note: Please write this yourself, not using an LLM.
 from stack import Stack
 from que import Queue
+
 
 
 class Graph:
